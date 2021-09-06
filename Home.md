@@ -6,7 +6,6 @@ In this ICP we are going to perform three different tasks.
 * CSS task
 * GRID task
 # HTML task
-### Source code for HTML task:
 * Here we write a HTML code using different tags.
 ![](https://github.com/tkt6g/ICP2/blob/main/screenshots/SS1.png)
 ![](https://github.com/tkt6g/ICP2/blob/main/screenshots/SS2.png)
